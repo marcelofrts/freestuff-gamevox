@@ -59,6 +59,16 @@
       "published_date": "2026-12-02 09:06:34",
       "end_date": "2026-12-05 23:59:00",
       "last_notified_at": "2026-12-03 15:38:01"
+    },
+    "3869": {
+      "id": 3869,
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "normalized_title": "strange antiquities",
+      "worth": "$17.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-03 11:00:16",
+      "end_date": "2026-12-10 23:59:00",
+      "last_notified_at": "2026-12-04 08:51:59"
     }
   }
 }
