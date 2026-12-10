@@ -69,6 +69,16 @@
       "published_date": "2026-12-03 11:00:16",
       "end_date": "2026-12-10 23:59:00",
       "last_notified_at": "2026-12-04 08:51:59"
+    },
+    "1302": {
+      "id": 1302,
+      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+      "normalized_title": "call of juarez: gunslinger",
+      "worth": "$14.99",
+      "platforms": "PC, Steam",
+      "published_date": "2026-12-09 13:10:38",
+      "end_date": "2026-12-11 23:59:00",
+      "last_notified_at": "2026-12-10 04:26:06"
     }
   }
 }
