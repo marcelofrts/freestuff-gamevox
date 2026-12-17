@@ -99,6 +99,16 @@
       "published_date": "2026-12-14 09:06:46",
       "end_date": "2026-12-15 23:59:00",
       "last_notified_at": "2026-12-15 11:11:29"
+    },
+    "3888": {
+      "id": 3888,
+      "title": "My Time at Sandrock (Epic Games) Giveaway",
+      "normalized_title": "my time at sandrock",
+      "worth": "$39.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-17 11:06:42",
+      "end_date": "2026-12-18 23:59:00",
+      "last_notified_at": "2026-12-17 16:47:53"
     }
   }
 }
