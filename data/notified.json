@@ -139,6 +139,16 @@
       "published_date": "2026-12-18 11:04:07",
       "end_date": "2026-12-19 23:59:00",
       "last_notified_at": "2026-12-18 17:48:02"
+    },
+    "3896": {
+      "id": 3896,
+      "title": "Vampire Party (Steam) Giveaway",
+      "normalized_title": "vampire party",
+      "worth": "$1.99",
+      "platforms": "PC, Steam",
+      "published_date": "2026-12-18 12:18:18",
+      "end_date": "2026-12-20 23:59:00",
+      "last_notified_at": "2026-12-18 21:38:09"
     }
   }
 }
