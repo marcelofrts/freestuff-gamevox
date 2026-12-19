@@ -149,6 +149,16 @@
       "published_date": "2026-12-18 12:18:18",
       "end_date": "2026-12-20 23:59:00",
       "last_notified_at": "2026-12-18 21:38:09"
+    },
+    "3899": {
+      "id": 3899,
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "normalized_title": "1000xresist",
+      "worth": "$19.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-19 11:06:03",
+      "end_date": "2026-12-20 23:59:00",
+      "last_notified_at": "2026-12-19 17:29:33"
     }
   }
 }
