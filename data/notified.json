@@ -169,6 +169,16 @@
       "published_date": "2026-12-20 11:04:38",
       "end_date": "2026-12-21 23:59:00",
       "last_notified_at": "2026-12-20 19:27:54"
+    },
+    "3906": {
+      "id": 3906,
+      "title": "Dungeon Clawler (Epic Games) Giveaway",
+      "normalized_title": "dungeon clawler",
+      "worth": "$14.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-22 11:05:02",
+      "end_date": "2026-12-23 23:59:00",
+      "last_notified_at": "2026-12-22 20:57:49"
     }
   }
 }
