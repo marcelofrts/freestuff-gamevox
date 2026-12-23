@@ -179,6 +179,16 @@
       "published_date": "2026-12-22 11:05:02",
       "end_date": "2026-12-23 23:59:00",
       "last_notified_at": "2026-12-22 20:57:49"
+    },
+    "3907": {
+      "id": 3907,
+      "title": "Fortune Seller (Epic Games) Giveaway",
+      "normalized_title": "fortune seller",
+      "worth": "$6.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-23 11:04:56",
+      "end_date": "2026-12-24 23:59:00",
+      "last_notified_at": "2026-12-23 21:05:09"
     }
   }
 }
