@@ -189,6 +189,16 @@
       "published_date": "2026-12-23 11:04:56",
       "end_date": "2026-12-24 23:59:00",
       "last_notified_at": "2026-12-23 21:05:09"
+    },
+    "3908": {
+      "id": 3908,
+      "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+      "normalized_title": "sea of stars: sunset edition",
+      "worth": "$34.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-24 11:06:26",
+      "end_date": "2026-12-25 23:59:00",
+      "last_notified_at": "2026-12-24 21:01:59"
     }
   }
 }
