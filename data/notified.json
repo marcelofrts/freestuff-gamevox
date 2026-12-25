@@ -199,6 +199,26 @@
       "published_date": "2026-12-24 11:06:26",
       "end_date": "2026-12-25 23:59:00",
       "last_notified_at": "2026-12-24 21:01:59"
+    },
+    "3910": {
+      "id": 3910,
+      "title": "Memoria (GOG) Giveaway",
+      "normalized_title": "memoria",
+      "worth": "$19.99",
+      "platforms": "PC, GOG",
+      "published_date": "2026-12-25 09:38:18",
+      "end_date": "2026-12-28 23:59:00",
+      "last_notified_at": "2026-12-25 16:15:16"
+    },
+    "3183": {
+      "id": 3183,
+      "title": "DEATHLOOP (Epic Games) Giveaway",
+      "normalized_title": "deathloop",
+      "worth": "$59.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-25 11:01:00",
+      "end_date": "2026-12-26 23:59:00",
+      "last_notified_at": "2026-12-25 16:15:18"
     }
   }
 }
