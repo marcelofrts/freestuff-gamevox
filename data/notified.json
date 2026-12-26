@@ -219,6 +219,16 @@
       "published_date": "2026-12-25 11:01:00",
       "end_date": "2026-12-26 23:59:00",
       "last_notified_at": "2026-12-25 16:15:18"
+    },
+    "3917": {
+      "id": 3917,
+      "title": "UNBEATABLE (Epic Games) Giveaway",
+      "normalized_title": "unbeatable",
+      "worth": "$27.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-26 11:06:33",
+      "end_date": "2026-12-27 23:59:00",
+      "last_notified_at": "2026-12-26 19:17:20"
     }
   }
 }
