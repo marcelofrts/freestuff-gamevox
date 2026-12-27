@@ -229,6 +229,16 @@
       "published_date": "2026-12-26 11:06:33",
       "end_date": "2026-12-27 23:59:00",
       "last_notified_at": "2026-12-26 19:17:20"
+    },
+    "3918": {
+      "id": 3918,
+      "title": "Monument Valley 3 (Epic Games) Giveaway",
+      "normalized_title": "monument valley 3",
+      "worth": "$14.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-27 11:03:35",
+      "end_date": "2026-12-28 23:59:00",
+      "last_notified_at": "2026-12-27 20:55:56"
     }
   }
 }
