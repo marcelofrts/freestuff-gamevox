@@ -239,6 +239,16 @@
       "published_date": "2026-12-27 11:03:35",
       "end_date": "2026-12-28 23:59:00",
       "last_notified_at": "2026-12-27 20:55:56"
+    },
+    "609": {
+      "id": 609,
+      "title": "Alien: Isolation (Epic Games) Giveaway",
+      "normalized_title": "alien: isolation",
+      "worth": "$39.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-28 11:03:09",
+      "end_date": "2026-12-29 23:59:00",
+      "last_notified_at": "2026-12-28 18:35:30"
     }
   }
 }
