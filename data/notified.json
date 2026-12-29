@@ -249,6 +249,16 @@
       "published_date": "2026-12-28 11:03:09",
       "end_date": "2026-12-29 23:59:00",
       "last_notified_at": "2026-12-28 18:35:30"
+    },
+    "3920": {
+      "id": 3920,
+      "title": "The Survivalists (Epic Games) Giveaway",
+      "normalized_title": "the survivalists",
+      "worth": "$24.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-29 11:06:57",
+      "end_date": "2026-12-30 23:59:00",
+      "last_notified_at": "2026-12-29 17:43:43"
     }
   }
 }
