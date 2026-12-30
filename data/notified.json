@@ -259,6 +259,26 @@
       "published_date": "2026-12-29 11:06:57",
       "end_date": "2026-12-30 23:59:00",
       "last_notified_at": "2026-12-29 17:43:43"
+    },
+    "3921": {
+      "id": 3921,
+      "title": "Anna's Quest (GOG) Giveaway",
+      "normalized_title": "anna's quest",
+      "worth": "$19.99",
+      "platforms": "PC, GOG",
+      "published_date": "2026-12-30 09:12:17",
+      "end_date": "2027-01-02 23:59:00",
+      "last_notified_at": "2026-12-30 19:04:31"
+    },
+    "3922": {
+      "id": 3922,
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "normalized_title": "another crab's treasure",
+      "worth": "$29.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-30 11:04:30",
+      "end_date": "2026-12-31 23:59:00",
+      "last_notified_at": "2026-12-30 19:04:33"
     }
   }
 }
