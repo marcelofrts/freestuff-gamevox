@@ -279,6 +279,16 @@
       "published_date": "2026-12-30 11:04:30",
       "end_date": "2026-12-31 23:59:00",
       "last_notified_at": "2026-12-30 19:04:33"
+    },
+    "3923": {
+      "id": 3923,
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "normalized_title": "payday 3",
+      "worth": "$29.99",
+      "platforms": "PC, Epic Games Store",
+      "published_date": "2026-12-31 11:06:14",
+      "end_date": "2027-01-07 23:59:00",
+      "last_notified_at": "2026-12-31 21:49:14"
     }
   }
 }
